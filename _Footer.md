@@ -1,0 +1,1 @@
+*La documentació que apareix en aquesta pàgina no es definitiva i, per tant, està subjecte a canvis propis del desenvolupament*
