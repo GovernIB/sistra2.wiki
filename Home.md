@@ -6,7 +6,8 @@ Fitxer   | Descripci&oacute;
 -------- | -----------------
 [DGDT_Migracion_tramites_SISTRA1-SISTRA2](https://github.com/GovernIB/sistra2/blob/master/doc/pdf/DGDT_Migracion_tramites_SISTRA1-SISTRA2.pdf) | Estrategia de migración de trámites de SISTRA1 a SISTRA2
 [DGDT_SISTRA2_AnalisisFuncional.pdf](https://github.com/GovernIB/sistra2/blob/master/doc/pdf/SISTRA2_AnalisisFuncional.pdf) | Análisis funcional SISTRA 2
-[DGTD_SISTRA2_DisenyoTecnico](https://github.com/GovernIB/sistra2/blob/master/doc/pdf/SISTRA2_DisenyoTecnico.pdf) | Diseño Técnico SISTRA2
+[DGDT_SISTRA2_DisenyoTecnico](https://github.com/GovernIB/sistra2/blob/master/doc/pdf/SISTRA2_DisenyoTecnico.pdf) | Diseño Técnico SISTRA2
+[DGDT_SISTRA2_MockPantallesSISTRA2](https://github.com/GovernIB/sistra2/blob/master/doc/pdf/DGDT_MockPantallasSISTRA2.pdf) | Mockup de Pantalles SISTRA2
 <br>
 
 Documentació mòdul Sistema Gestor de Tramitació (STG)
