@@ -22,6 +22,15 @@ Documentació mòdul Assistent de Tramitació (STT)
 =======
 Fitxer   | Descripci&oacute;
 -------- | -----------------
+[SISTRAMIT_Manual_Instalacio.odt](https://github.com/GovernIB/sistra2/blob/sistra2-1.0/sistramit/doc/SISTRAMIT_Manual_Instalacio.odt) | Manual d'instalació i configuració de Sistramit
+[SISTRAMIT_Manual_Integracio.odt](https://github.com/GovernIB/sistra2/blob/sistra2-1.0/sistramit/doc/SISTRAMIT_Manual_Integracio.odt) | Manual d'integració amb Sistramit
 [SISTRAMIT-BBDD-DiagramaTablas.pdf](https://github.com/GovernIB/sistra2/blob/sistra2-1.0/sistramit/doc/SISTRAMIT-BBDD-DiagramaTablas.pdf) | Model de dades - Documentació taules
 [SISTRAMIT-BBDD-DocumentacionTablas.pdf](https://github.com/GovernIB/sistra2/blob/sistra2-1.0/sistramit/doc/SISTRAMIT-BBDD-DocumentacionTablas.pdf) | Model de dades - Diagrama de taules 
+<br>
+
+Documentació mòdul Helpdesk (STH)
+=======
+Fitxer   | Descripci&oacute;
+-------- | -----------------
+[SISTRAHELP_Manual_Instalacio.odt](https://github.com/GovernIB/sistra2/blob/sistra2-1.0/sistrahelp/doc/SISTRAHELP_Manual_Instalacio.odt) | Manual d'instalació i configuració de Sistrahelp
 <br>
