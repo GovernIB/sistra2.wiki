@@ -4,7 +4,7 @@ Documentació SISTRA 2
 =======
 Fitxer   | Descripci&oacute;
 -------- | -----------------
-[SISTRA2_Arquitectura.odt](https://github.com/GovernIB/sistra2/blob/sistra2-1.0/doc/SISTRA2_Arquitectura.odt) | arquitectura i visió global de SISTRA2
+[SISTRA2_Arquitectura.odt](https://github.com/GovernIB/sistra2/blob/sistra2-1.0/doc/SISTRA2_Arquitectura.odt) | Arquitectura i visió global de SISTRA2
 [SISTRA2_Manual_Deploy.odt](https://github.com/GovernIB/sistra2/blob/sistra2-1.0/doc/SISTRA2_Manual_Deploy.odt) | Manual per deployar a repositori Maven de Github
 <br>
 
@@ -22,6 +22,6 @@ Documentació mòdul Assistent de Tramitació (STT)
 =======
 Fitxer   | Descripci&oacute;
 -------- | -----------------
-[STT-BBDD-DocumentacionTablas](https://github.com/GovernIB/sistra2/blob/sistra2-1.0/sistramit/doc/STT-BBDD-DocumentacionTablas.pdf) | Modelo de datos - Documentación tablas
-[STT-BBDD-DiagramaTablas](https://github.com/GovernIB/sistra2/blob/sistra2-1.0/sistrages/doc/STG-BBDD-DiagramaTablas-Formularios.pdf) | Modelo de datos - Diagrama de tablas 
+[SISTRAMIT-BBDD-DiagramaTablas.pdf](https://github.com/GovernIB/sistra2/blob/sistra2-1.0/sistramit/doc/SISTRAMIT-BBDD-DiagramaTablas.pdf) | Model de dades - Documentació taules
+[SISTRAMIT-BBDD-DocumentacionTablas.pdf](https://github.com/GovernIB/sistra2/blob/sistra2-1.0/sistramit/doc/SISTRAMIT-BBDD-DocumentacionTablas.pdf) | Model de dades - Diagrama de taules 
 <br>
